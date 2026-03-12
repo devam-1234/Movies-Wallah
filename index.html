@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movies Wallah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top-nav">
+    <div class="logo">MOVIES WALLAH</div>
+    <button class="signin-btn" type="button">Sign In</button>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-badge">Featured</p>
+        <h1 id="heroTitle">The Last Horizon</h1>
+        <p class="hero-description" id="heroDescription">
+          A retired pilot is forced back into space to rescue a missing crew stranded beyond the edge of known galaxies.
+        </p>
+        <div class="hero-actions">
+          <button class="play-btn" id="heroPlayButton" type="button">▶ Play</button>
+          <button class="info-btn" type="button">More Info</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-section" aria-label="Movie categories">
+      <h2>Trending Now</h2>
+      <div class="movie-row" data-category="Trending Now"></div>
+
+      <h2>Action Thrillers</h2>
+      <div class="movie-row" data-category="Action Thrillers"></div>
+
+      <h2>Family Picks</h2>
+      <div class="movie-row" data-category="Family Picks"></div>
+
+      <h2>Science Fiction</h2>
+      <div class="movie-row" data-category="Science Fiction"></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
